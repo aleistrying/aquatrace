@@ -6,3 +6,8 @@ logs/
 .venv/
 venv/
 .DS_Store
+
+# Local agent files
+web/CLAUDE.md
+web/AGENTS.md
+web/.claude/
